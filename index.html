@@ -37,10 +37,7 @@
       <div class="commentary-bar" id="commentaryBar" hidden></div>
 
       <!-- 劇情按鍵提示(拋約拿下海) -->
-      <p class="ver-note-row" style="margin:.7rem 0 0;text-align:center">
-            <button type="button" id="appVerOpen" style="font:inherit;font-size:.82rem;line-height:1.2;padding:.5rem 1rem;min-height:40px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;opacity:.65;cursor:pointer">🏷️ 改版簡歷・看看前幾版做了什麼</button>
-          </p>
-          <button class="action-prompt" id="actionPrompt" hidden>▶</button>
+      <button class="action-prompt" id="actionPrompt" hidden>▶</button>
 
       <!-- 操作提示 -->
       <div class="controls-panel" id="controlsPanel" hidden>
@@ -106,6 +103,9 @@
           </div>
 
           <p class="home-hint" id="modeHint">A/D 或 ←/→ 左右穩舵、空白鍵按住舀水,撐過越來越猛的風暴。水手掣籤掣出約拿,照約拿的話把他拋入海中——海的狂浪就平息了(拿1:15)。這是一段可以慢慢體會的聖經故事,永遠不會輸。</p>
+          <p class="ver-note-row" style="margin:.7rem 0 0;text-align:center">
+            <button type="button" id="appVerOpen" style="font:inherit;font-size:.82rem;line-height:1.2;padding:.5rem 1rem;min-height:40px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;opacity:.65;cursor:pointer">🏷️ 改版簡歷・看看前幾版做了什麼</button>
+          </p>
           <button class="start-button" id="startButton">開始</button>
         </div>
       </div>
@@ -241,7 +241,7 @@
   // 最新的放最前面。改版只要在這裡插一筆。
   var APP_VERSIONS = [
     {
-      "v": "nf6",
+      "v": "nf7",
       "d": "2026-12-09",
       "t": "選單多一顆「🏷️ 改版簡歷」鈕。以前畫面右下角只看得到版本號,卻看不到那一版到底做了什麼;現在點開就有這一份清單,視窗右上角有 ✕ 可以直接關掉,家長和老師可以知道每次更新孩子多了哪些東西可以玩。玩法沒有變。"
     },
